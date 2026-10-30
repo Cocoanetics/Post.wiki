@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Documentation/Post_Logo.png" alt="Post Logo" width="400"/>
+  <img src="https://github.com/Cocoanetics/Post/raw/main/Documentation/Post_Logo.png" alt="Post Logo" width="400"/>
 </p>
 
 # Post 🏤
